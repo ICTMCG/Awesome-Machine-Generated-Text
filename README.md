@@ -2696,6 +2696,7 @@
 - Content at Scale AI Content Detector [[demo]](https://contentatscale.ai/ai-content-detector/) 
 - Writefull GPT Detector [[demo]](https://x.writefull.com/gpt-detector) 
 - Checkfor.ai [[demo]](https://checkfor.ai/product/) 
+- InkSonar (MIT mmBERT-small offline CLI & browser-local demo) [[demo]](https://huggingface.co/spaces/InkSonar/ai-detector-demo) [[home]](https://inksonar.com/) [[repo]](https://github.com/Lavande/inksonar-local) [[model]](https://huggingface.co/InkSonar/inksonar-mmbert-small) ![](https://img.shields.io/badge/2026.12-blue)
 
 
 ### Datasets
